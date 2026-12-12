@@ -76,7 +76,7 @@ function Shell({ session }) {
           </div>
           <div>
             <h1>Crops-Sikap</h1>
-            <p>Draft for review. Not yet reviewed or approved by the adviser or the academic panel. Tigaon, Camarines Sur.</p>
+            <p>Tigaon, Camarines Sur</p>
           </div>
         </div>
         <div className="who">
